@@ -1,10 +1,17 @@
 body{
     background: black;
     text-align: center;
-    color: yellow;
+    color: rgb(214, 164, 217);
     padding: 50px;
     box-sizing: border-box;
 }
 ul{
     text-align: left;
+}
+
+img{
+    width: 150px;
+}
+ul li{
+    list-style: none;
 }
